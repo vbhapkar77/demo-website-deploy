@@ -16,4 +16,4 @@ python3 -m http.server 8000
 
 Connected to Vercel — `git push origin main` triggers a production deploy.
 
-**Live URL:** _add after first deploy_
+**Live URL:** https://demo-website-deploy-sandy.vercel.app/
