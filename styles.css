@@ -488,20 +488,22 @@ section {
 /* ---- responsive ---- */
 @media (max-width: 768px) {
   .nav__links {
-    position: absolute;
-    inset: 64px 0 auto 0;
+    display: none;
+    position: fixed;
+    top: 64px;
+    left: 0;
+    right: 0;
     flex-direction: column;
     background: var(--bg-elev);
     border-bottom: 1px solid var(--border);
-    padding: 16px 24px 24px;
-    gap: 16px;
+    padding: 20px 24px 24px;
+    gap: 14px;
     align-items: stretch;
     text-align: left;
-    transform: translateY(-110%);
-    transition: transform 0.25s ease;
+    z-index: 49;
   }
   .nav__links.is-open {
-    transform: translateY(0);
+    display: flex;
   }
   .nav__toggle {
     display: inline-flex;
